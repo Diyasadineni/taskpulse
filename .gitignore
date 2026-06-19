@@ -1,0 +1,18 @@
+## .NET
+bin/
+obj/
+*.user
+.vs/
+.vscode/
+appsettings.Development.json
+
+## Docker
+.dockerignore
+
+## Migrations (commit these, but ignore local overrides)
+# Uncomment below if you want to exclude migrations:
+# **/Migrations/
+
+## OS
+.DS_Store
+Thumbs.db
